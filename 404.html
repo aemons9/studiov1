@@ -1,88 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Back shortly</title>
-<meta name="description" content="Encore pending.">
-<meta name="robots" content="noindex,nofollow">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#06080c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23060810'/%3E%3Ccircle cx='8' cy='8' r='3.2' fill='%23ff4038'/%3E%3C/svg%3E">
+<title>Wrong platform · Mumidas × VERALABS · Vol. 01</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07081a">
+<link rel="icon" href="/assets/img/dial.svg" type="image/svg+xml">
 <style>
-:root{--type:#ece7db;--voice:#f4e4cd;--red:#ff4038;--grey:#8e949e;--neon:#ff2b26;
- --mono:"Nimbus Mono PS","Courier New",Courier,monospace;
- --serif:"EB Garamond","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{background:#05070a;color:var(--type);min-height:100vh;min-height:100dvh}
-.card{position:relative;min-height:100vh;min-height:100dvh;overflow:hidden;
- background:
-  radial-gradient(60% 46% at 80% 17%,rgba(255,42,36,.13),transparent 72%),
-  radial-gradient(70% 50% at 0% 104%,rgba(44,110,158,.16),transparent 72%),
-  linear-gradient(#040507 0,#07090d 36%,#0a0d13 73%,#0b0e15 100%)}
-.card::after{content:"";position:absolute;inset:0;pointer-events:none;
- background:radial-gradient(ellipse 70% 62% at 50% 47%,transparent 40%,rgba(0,0,0,.55) 100%)}
-.bokeh,.beads,.rain,.glow{position:absolute;inset:0;pointer-events:none}
-.bokeh{background-image:radial-gradient(circle 3.33vmin at 24.5% 88.0%,rgba(255,166,74,0.128) 0,rgba(255,166,74,0.128) 80%,rgba(255,166,74,0.192) 92%,transparent 100%),radial-gradient(circle 3.20vmin at 67.6% 95.0%,rgba(255,166,74,0.066) 0,rgba(255,166,74,0.066) 80%,rgba(255,166,74,0.098) 92%,transparent 100%),radial-gradient(circle 2.10vmin at 53.3% 70.1%,rgba(207,224,245,0.065) 0,rgba(207,224,245,0.065) 80%,rgba(207,224,245,0.098) 92%,transparent 100%),radial-gradient(circle 4.31vmin at 69.5% 99.9%,rgba(255,166,74,0.060) 0,rgba(255,166,74,0.060) 80%,rgba(255,166,74,0.090) 92%,transparent 100%),radial-gradient(circle 2.00vmin at 81.2% 95.8%,rgba(255,74,66,0.139) 0,rgba(255,74,66,0.139) 80%,rgba(255,74,66,0.209) 92%,transparent 100%),radial-gradient(circle 1.98vmin at 97.6% 92.2%,rgba(255,166,74,0.108) 0,rgba(255,166,74,0.108) 80%,rgba(255,166,74,0.163) 92%,transparent 100%),radial-gradient(circle 2.53vmin at 77.0% 83.4%,rgba(255,212,154,0.157) 0,rgba(255,212,154,0.157) 80%,rgba(255,212,154,0.235) 92%,transparent 100%),radial-gradient(circle 2.26vmin at 64.7% 86.9%,rgba(255,166,74,0.133) 0,rgba(255,166,74,0.133) 80%,rgba(255,166,74,0.199) 92%,transparent 100%),radial-gradient(circle 1.59vmin at 55.7% 90.4%,rgba(255,74,66,0.114) 0,rgba(255,74,66,0.114) 80%,rgba(255,74,66,0.171) 92%,transparent 100%),radial-gradient(circle 2.29vmin at 28.1% 68.8%,rgba(255,212,154,0.105) 0,rgba(255,212,154,0.105) 80%,rgba(255,212,154,0.158) 92%,transparent 100%),radial-gradient(circle 1.58vmin at 61.2% 77.0%,rgba(255,74,66,0.116) 0,rgba(255,74,66,0.116) 80%,rgba(255,74,66,0.174) 92%,transparent 100%),radial-gradient(circle 3.39vmin at 56.9% 95.7%,rgba(255,166,74,0.059) 0,rgba(255,166,74,0.059) 80%,rgba(255,166,74,0.088) 92%,transparent 100%),radial-gradient(circle 2.40vmin at 66.0% 98.2%,rgba(207,224,245,0.162) 0,rgba(207,224,245,0.162) 80%,rgba(207,224,245,0.243) 92%,transparent 100%),radial-gradient(circle 3.72vmin at 1.6% 67.4%,rgba(255,74,66,0.127) 0,rgba(255,74,66,0.127) 80%,rgba(255,74,66,0.190) 92%,transparent 100%),radial-gradient(circle 3.92vmin at 13.9% 77.7%,rgba(255,212,154,0.074) 0,rgba(255,212,154,0.074) 80%,rgba(255,212,154,0.112) 92%,transparent 100%),radial-gradient(circle 3.44vmin at 87.5% 76.2%,rgba(255,166,74,0.158) 0,rgba(255,166,74,0.158) 80%,rgba(255,166,74,0.237) 92%,transparent 100%),radial-gradient(circle 2.74vmin at 71.6% 71.0%,rgba(255,166,74,0.120) 0,rgba(255,166,74,0.120) 80%,rgba(255,166,74,0.180) 92%,transparent 100%),radial-gradient(circle 3.47vmin at 59.7% 75.7%,rgba(255,212,154,0.072) 0,rgba(255,212,154,0.072) 80%,rgba(255,212,154,0.108) 92%,transparent 100%),radial-gradient(circle 1.94vmin at 55.4% 56.0%,rgba(255,166,74,0.070) 0,rgba(255,166,74,0.070) 80%,rgba(255,166,74,0.105) 92%,transparent 100%),radial-gradient(circle 2.45vmin at 69.3% 50.7%,rgba(255,166,74,0.167) 0,rgba(255,166,74,0.167) 80%,rgba(255,166,74,0.250) 92%,transparent 100%),radial-gradient(circle 1.89vmin at 92.7% 52.1%,rgba(255,166,74,0.170) 0,rgba(255,166,74,0.170) 80%,rgba(255,166,74,0.255) 92%,transparent 100%),radial-gradient(circle 1.37vmin at 51.2% 42.4%,rgba(255,166,74,0.163) 0,rgba(255,166,74,0.163) 80%,rgba(255,166,74,0.244) 92%,transparent 100%),radial-gradient(circle 0.90vmin at 74.8% 57.8%,rgba(255,212,154,0.090) 0,rgba(255,212,154,0.090) 80%,rgba(255,212,154,0.135) 92%,transparent 100%),radial-gradient(circle 10.28vmin at 49.6% 96.4%,rgba(255,74,66,0.031) 0,rgba(255,74,66,0.031) 55%,transparent 100%),radial-gradient(circle 9.64vmin at 16.0% 87.5%,rgba(255,166,74,0.043) 0,rgba(255,166,74,0.043) 55%,transparent 100%),radial-gradient(circle 11.81vmin at 22.0% 81.6%,rgba(255,166,74,0.036) 0,rgba(255,166,74,0.036) 55%,transparent 100%),radial-gradient(circle 10.63vmin at 19.3% 86.2%,rgba(207,224,245,0.030) 0,rgba(207,224,245,0.030) 55%,transparent 100%)}
-.beads{background-image:radial-gradient(circle 3.6px at 35.4% 4.7%,rgba(40,46,60,0.24) 0,rgba(40,46,60,0.24) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 2.0px at 75.3% 59.8%,rgba(40,46,60,0.38) 0,rgba(40,46,60,0.38) 62%,rgba(158,168,189,0.22) 88%,transparent 100%),radial-gradient(circle 4.2px at 19.7% 48.1%,rgba(40,46,60,0.29) 0,rgba(40,46,60,0.29) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 2.5px at 29.4% 43.6%,rgba(40,46,60,0.40) 0,rgba(40,46,60,0.40) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 2.9px at 12.0% 81.7%,rgba(40,46,60,0.29) 0,rgba(40,46,60,0.29) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 2.5px at 39.1% 4.3%,rgba(40,46,60,0.30) 0,rgba(40,46,60,0.30) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 6.0px at 44.3% 86.9%,rgba(40,46,60,0.23) 0,rgba(40,46,60,0.23) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 5.2px at 53.4% 13.7%,rgba(40,46,60,0.29) 0,rgba(40,46,60,0.29) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 2.5px at 88.5% 54.4%,rgba(40,46,60,0.23) 0,rgba(40,46,60,0.23) 62%,rgba(158,168,189,0.13) 88%,transparent 100%),radial-gradient(circle 2.6px at 25.3% 86.1%,rgba(40,46,60,0.32) 0,rgba(40,46,60,0.32) 62%,rgba(158,168,189,0.19) 88%,transparent 100%),radial-gradient(circle 5.2px at 37.4% 34.8%,rgba(40,46,60,0.27) 0,rgba(40,46,60,0.27) 62%,rgba(158,168,189,0.16) 88%,transparent 100%),radial-gradient(circle 5.7px at 71.4% 66.3%,rgba(40,46,60,0.33) 0,rgba(40,46,60,0.33) 62%,rgba(158,168,189,0.19) 88%,transparent 100%),radial-gradient(circle 4.3px at 91.2% 44.2%,rgba(40,46,60,0.35) 0,rgba(40,46,60,0.35) 62%,rgba(158,168,189,0.20) 88%,transparent 100%),radial-gradient(circle 2.5px at 83.3% 89.0%,rgba(40,46,60,0.25) 0,rgba(40,46,60,0.25) 62%,rgba(158,168,189,0.15) 88%,transparent 100%),radial-gradient(circle 4.1px at 53.3% 80.6%,rgba(40,46,60,0.29) 0,rgba(40,46,60,0.29) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 2.3px at 95.3% 30.2%,rgba(40,46,60,0.24) 0,rgba(40,46,60,0.24) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 2.4px at 4.0% 72.2%,rgba(40,46,60,0.37) 0,rgba(40,46,60,0.37) 62%,rgba(158,168,189,0.21) 88%,transparent 100%),radial-gradient(circle 5.2px at 85.9% 99.0%,rgba(40,46,60,0.31) 0,rgba(40,46,60,0.31) 62%,rgba(158,168,189,0.18) 88%,transparent 100%),radial-gradient(circle 4.9px at 62.0% 82.6%,rgba(40,46,60,0.28) 0,rgba(40,46,60,0.28) 62%,rgba(158,168,189,0.16) 88%,transparent 100%),radial-gradient(circle 3.2px at 75.7% 11.7%,rgba(40,46,60,0.43) 0,rgba(40,46,60,0.43) 62%,rgba(158,168,189,0.25) 88%,transparent 100%),radial-gradient(circle 5.1px at 47.2% 27.2%,rgba(40,46,60,0.32) 0,rgba(40,46,60,0.32) 62%,rgba(158,168,189,0.18) 88%,transparent 100%),radial-gradient(circle 3.0px at 1.4% 3.9%,rgba(40,46,60,0.29) 0,rgba(40,46,60,0.29) 62%,rgba(158,168,189,0.17) 88%,transparent 100%),radial-gradient(circle 5.4px at 92.9% 25.2%,rgba(40,46,60,0.40) 0,rgba(40,46,60,0.40) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 5.0px at 41.8% 98.3%,rgba(40,46,60,0.32) 0,rgba(40,46,60,0.32) 62%,rgba(158,168,189,0.19) 88%,transparent 100%),radial-gradient(circle 5.6px at 26.6% 46.2%,rgba(40,46,60,0.33) 0,rgba(40,46,60,0.33) 62%,rgba(158,168,189,0.19) 88%,transparent 100%),radial-gradient(circle 3.9px at 20.0% 37.8%,rgba(40,46,60,0.26) 0,rgba(40,46,60,0.26) 62%,rgba(158,168,189,0.15) 88%,transparent 100%),radial-gradient(circle 5.3px at 57.1% 4.4%,rgba(40,46,60,0.26) 0,rgba(40,46,60,0.26) 62%,rgba(158,168,189,0.15) 88%,transparent 100%),radial-gradient(circle 3.2px at 11.1% 58.7%,rgba(40,46,60,0.40) 0,rgba(40,46,60,0.40) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 5.3px at 49.7% 52.1%,rgba(40,46,60,0.27) 0,rgba(40,46,60,0.27) 62%,rgba(158,168,189,0.16) 88%,transparent 100%),radial-gradient(circle 3.7px at 74.0% 64.6%,rgba(40,46,60,0.42) 0,rgba(40,46,60,0.42) 62%,rgba(158,168,189,0.24) 88%,transparent 100%),radial-gradient(circle 2.6px at 3.2% 85.5%,rgba(40,46,60,0.40) 0,rgba(40,46,60,0.40) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 4.0px at 16.1% 6.3%,rgba(40,46,60,0.41) 0,rgba(40,46,60,0.41) 62%,rgba(158,168,189,0.24) 88%,transparent 100%),radial-gradient(circle 4.4px at 26.2% 48.7%,rgba(40,46,60,0.27) 0,rgba(40,46,60,0.27) 62%,rgba(158,168,189,0.16) 88%,transparent 100%),radial-gradient(circle 3.8px at 53.0% 1.9%,rgba(40,46,60,0.38) 0,rgba(40,46,60,0.38) 62%,rgba(158,168,189,0.22) 88%,transparent 100%),radial-gradient(circle 2.2px at 34.3% 22.6%,rgba(40,46,60,0.37) 0,rgba(40,46,60,0.37) 62%,rgba(158,168,189,0.21) 88%,transparent 100%),radial-gradient(circle 5.0px at 42.9% 90.6%,rgba(40,46,60,0.25) 0,rgba(40,46,60,0.25) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 5.3px at 90.6% 92.3%,rgba(40,46,60,0.39) 0,rgba(40,46,60,0.39) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 4.7px at 67.8% 71.6%,rgba(40,46,60,0.34) 0,rgba(40,46,60,0.34) 62%,rgba(158,168,189,0.20) 88%,transparent 100%),radial-gradient(circle 4.9px at 26.2% 14.1%,rgba(40,46,60,0.35) 0,rgba(40,46,60,0.35) 62%,rgba(158,168,189,0.20) 88%,transparent 100%),radial-gradient(circle 4.4px at 6.5% 63.9%,rgba(40,46,60,0.33) 0,rgba(40,46,60,0.33) 62%,rgba(158,168,189,0.19) 88%,transparent 100%),radial-gradient(circle 3.5px at 77.0% 86.9%,rgba(40,46,60,0.39) 0,rgba(40,46,60,0.39) 62%,rgba(158,168,189,0.23) 88%,transparent 100%),radial-gradient(circle 3.7px at 49.9% 57.0%,rgba(40,46,60,0.41) 0,rgba(40,46,60,0.41) 62%,rgba(158,168,189,0.24) 88%,transparent 100%),radial-gradient(circle 3.4px at 44.6% 94.3%,rgba(40,46,60,0.36) 0,rgba(40,46,60,0.36) 62%,rgba(158,168,189,0.21) 88%,transparent 100%),radial-gradient(circle 3.5px at 90.4% 68.0%,rgba(40,46,60,0.24) 0,rgba(40,46,60,0.24) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 5.3px at 47.9% 41.6%,rgba(40,46,60,0.38) 0,rgba(40,46,60,0.38) 62%,rgba(158,168,189,0.22) 88%,transparent 100%),radial-gradient(circle 3.6px at 97.6% 44.9%,rgba(40,46,60,0.34) 0,rgba(40,46,60,0.34) 62%,rgba(158,168,189,0.20) 88%,transparent 100%),radial-gradient(circle 2.9px at 74.5% 8.8%,rgba(40,46,60,0.25) 0,rgba(40,46,60,0.25) 62%,rgba(158,168,189,0.15) 88%,transparent 100%),radial-gradient(circle 5.9px at 32.8% 30.4%,rgba(40,46,60,0.27) 0,rgba(40,46,60,0.27) 62%,rgba(158,168,189,0.15) 88%,transparent 100%),radial-gradient(circle 2.8px at 92.5% 29.9%,rgba(40,46,60,0.42) 0,rgba(40,46,60,0.42) 62%,rgba(158,168,189,0.24) 88%,transparent 100%),radial-gradient(circle 2.5px at 9.7% 12.1%,rgba(40,46,60,0.24) 0,rgba(40,46,60,0.24) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 2.6px at 38.9% 21.8%,rgba(40,46,60,0.23) 0,rgba(40,46,60,0.23) 62%,rgba(158,168,189,0.13) 88%,transparent 100%),radial-gradient(circle 2.9px at 69.4% 5.8%,rgba(40,46,60,0.34) 0,rgba(40,46,60,0.34) 62%,rgba(158,168,189,0.20) 88%,transparent 100%),radial-gradient(circle 4.8px at 87.6% 65.6%,rgba(40,46,60,0.37) 0,rgba(40,46,60,0.37) 62%,rgba(158,168,189,0.21) 88%,transparent 100%),radial-gradient(circle 2.6px at 79.1% 84.6%,rgba(40,46,60,0.24) 0,rgba(40,46,60,0.24) 62%,rgba(158,168,189,0.14) 88%,transparent 100%),radial-gradient(circle 4.1px at 61.9% 51.8%,rgba(40,46,60,0.38) 0,rgba(40,46,60,0.38) 62%,rgba(158,168,189,0.22) 88%,transparent 100%),radial-gradient(circle 3.7px at 18.1% 70.2%,rgba(40,46,60,0.31) 0,rgba(40,46,60,0.31) 62%,rgba(158,168,189,0.18) 88%,transparent 100%)}
-.glow{inset:0 0 auto auto;top:4%;right:-6%;width:62vmin;height:30vmin;border-radius:50%;
- background:radial-gradient(closest-side,rgba(255,43,38,.20),rgba(255,43,38,.07) 55%,transparent);filter:blur(6px);
- animation:flick 7s steps(1,end) infinite}
-@keyframes flick{0%,38%,44%,100%{opacity:1}39%{opacity:.55}41%{opacity:.9}42%{opacity:.4}}
-.drop{position:absolute;top:0;left:var(--x);width:calc(var(--r)*2);height:calc(var(--r)*2);margin-left:calc(var(--r)*-1);
- border-radius:50%;background:radial-gradient(circle at 35% 32%,#fff 0,rgba(255,255,255,.9) 12%,rgba(40,46,60,.6) 30%,rgba(40,46,60,.6) 72%,rgba(158,168,189,.55) 92%);
- animation:run var(--d) linear infinite;animation-delay:var(--s)}
-.drop::before{content:"";position:absolute;left:50%;bottom:100%;width:max(2px,calc(var(--r)*.45));height:var(--t);transform:translateX(-50%);
- background:linear-gradient(transparent,rgba(180,190,210,.16))}
-@keyframes run{0%{transform:translateY(-22vh)}16%{transform:translateY(6vh)}26%{transform:translateY(6vh)}100%{transform:translateY(112vh)}}
-.col{position:relative;z-index:2;width:min(920px,100%);margin:0 auto;min-height:100vh;min-height:100dvh;
- padding:clamp(72px,17vh,190px) clamp(24px,8vw,64px) 96px;display:flex;flex-direction:column;align-items:flex-start}
-.mast{font:700 clamp(11px,1.9vw,15px)/1 var(--mono);letter-spacing:.12em;color:var(--grey);text-transform:uppercase}
-.row{width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:clamp(40px,11vh,120px)}
-.kick{font:700 clamp(13px,2.5vw,22px)/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.kick .r{color:var(--red)}.kick .g{color:var(--grey)}
-.stamp{font:700 clamp(13px,2.4vw,21px)/1 var(--mono);letter-spacing:.24em;text-indent:.24em;color:rgba(255,64,56,.88);
- border:3px solid rgba(255,64,56,.78);outline:1px solid rgba(255,64,56,.5);outline-offset:3px;padding:.42em .8em;transform:rotate(-4deg);
- filter:url(#ink);user-select:none}
-h1{margin-top:clamp(18px,3.4vh,34px);font:700 min(5.6vw,50px)/1.2 var(--mono);color:var(--type);letter-spacing:0;
- text-shadow:0 0 18px rgba(236,231,219,.10);text-wrap:balance}
-.voice{margin-top:clamp(20px,4vh,44px);font:italic 400 clamp(26px,5.4vw,56px)/1.3 var(--serif);color:var(--voice);max-width:15em;text-wrap:balance;
- text-shadow:0 0 24px rgba(255,190,130,.20)}
-.foot{position:absolute;z-index:2;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));text-align:center;
- font:700 11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
-.foot a{color:inherit;text-underline-offset:3px}
-.foot a:hover,.foot a:focus-visible{color:var(--type)}
-@media (max-width:420px){h1{font-size:min(7vw,30px)}}
-@media (prefers-reduced-motion:reduce){.drop,.glow{animation:none}.drop{transform:translateY(30vh)}}
+@font-face{font-family:Anton;src:url(/assets/fonts/anton.woff) format("woff");font-display:swap}
+@font-face{font-family:Lato;font-weight:900;src:url(/assets/fonts/lato-black.woff) format("woff");font-display:swap}
+@font-face{font-family:Garamond;font-style:italic;src:url(/assets/fonts/garamond-italic.woff) format("woff");font-display:swap}
+@font-face{font-family:VJP;font-weight:700;src:url(/assets/fonts/jp.woff) format("woff");font-display:swap}
+html,body{margin:0;min-height:100%;background:#07081a;color:#fff4dc}
+body{min-height:100svh;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box;
+  background:radial-gradient(800px 500px at 50% 30%,rgba(255,59,48,.16),transparent 60%),linear-gradient(180deg,#07081a,#0b1030 70%,#07081a)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:url(/assets/img/grain.png);opacity:.05}
+.k{font:900 11.5px/1.5 Lato,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#8fe6ff;margin:0}
+.k i{font-style:normal;color:#ff4f93;padding:0 .5em}
+.sign{display:inline-flex;align-items:center;gap:18px;margin:28px 0 8px;padding:14px 22px;background:#101a46;border:3px solid #06060c;
+  box-shadow:0 0 0 2px #2a356e,8px 8px 0 #e52861}
+.sign b{font:700 clamp(2rem,8vw,3.4rem)/1 VJP,"Noto Sans JP",sans-serif;color:#ffc94d;letter-spacing:.12em;animation:flick 3.2s steps(1) infinite}
+.sign span{font:900 11px/1.3 Lato,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#aab3d6;text-align:left}
+@keyframes flick{0%,86%,92%,100%{opacity:1}88%,90%{opacity:.35}}
+h1{font:400 clamp(3.2rem,12vw,7rem)/.88 Anton,Impact,sans-serif;text-transform:uppercase;margin:.3em 0 .1em;text-shadow:4px 5px 0 #e52861}
+p.s{font:italic 400 clamp(1.3rem,3.6vw,1.8rem)/1.3 Garamond,Georgia,serif;margin:0 0 1.6em}
+.track{position:relative;width:min(520px,82vw);height:70px;margin:0 auto 1.8em}
+.track::before{content:"";position:absolute;left:0;right:0;bottom:12px;height:3px;background:#3a4680;
+  box-shadow:0 10px 0 -1px #3a4680}
+.track::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:6px;background:repeating-linear-gradient(90deg,#2a2f4d 0 8px,transparent 8px 26px)}
+.cat{position:absolute;left:58%;bottom:15px;height:52px;width:calc(52px * 151 / 132);
+  background:url(/assets/img/cat-strip.webp) no-repeat;background-size:calc(52px * 755 / 132) 52px;background-position:calc(-4 * 52px * 151 / 132) 0}
+a{display:inline-block;font:900 12.5px/1 Lato,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;
+  padding:15px 20px;background:#fff4dc;color:#06060c;border:2px solid #06060c;box-shadow:5px 5px 0 #ff4f93}
+a:hover,a:focus-visible{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #ff4f93}
+a:focus-visible{outline:3px solid #ffc94d;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.sign b{animation:none}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" aria-hidden="true" focusable="false"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.7 1.55" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
-<main class="card">
-  <div class="glow" aria-hidden="true"></div>
-  <div class="bokeh" aria-hidden="true"></div>
-  <div class="beads" aria-hidden="true"></div>
-  <div class="rain" aria-hidden="true">
-    <i class="drop" style="--x:16.3%;--r:7.0px;--t:304px;--d:11.0s;--s:-1.1s"></i>
-    <i class="drop" style="--x:29.4%;--r:5.5px;--t:271px;--d:12.7s;--s:-7.9s"></i>
-    <i class="drop" style="--x:41.9%;--r:8.0px;--t:326px;--d:14.4s;--s:-4.8s"></i>
-    <i class="drop" style="--x:55.9%;--r:5.0px;--t:260px;--d:16.1s;--s:-13.0s"></i>
-    <i class="drop" style="--x:68.7%;--r:6.5px;--t:293px;--d:17.8s;--s:-3.2s"></i>
-    <i class="drop" style="--x:80.4%;--r:9.0px;--t:348px;--d:11.5s;--s:-6.3s"></i>
-    <i class="drop" style="--x:93.0%;--r:6.0px;--t:282px;--d:13.2s;--s:-11.9s"></i>
-  </div>
-  <div class="col">
-    <p class="mast">STUDIO V&nbsp;&nbsp;·&nbsp;&nbsp;01:30–05:00</p>
-    <div class="row">
-      <p class="kick"><span class="r">Case file&nbsp;&nbsp;·&nbsp;&nbsp;On pause</span><br><span class="g">Be right back</span></p>
-      <p class="stamp" aria-hidden="true">CLOSED</p>
-    </div>
-    <h1>Encore pending.</h1>
-    <p class="voice">The crowd has not gone home.</p>
-  </div>
-  <p class="foot"><a href="/privacy-policy.html">Privacy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service.html">Terms</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/data-deletion.html">Data deletion</a></p>
-
+<main>
+  <p class="k">VERALABS<i>/</i>Vol. 01</p>
+  <div class="sign"><b lang="ja">回送</b><span>Not in service<br>Platform unknown</span></div>
+  <h1>Wrong platform.</h1>
+  <p class="s">No train stops here. The cat is waiting anyway.</p>
+  <div class="track" aria-hidden="true"><span class="cat"></span></div>
+  <a href="/">Back to Vol. 01</a>
 </main>
 </body>
 </html>

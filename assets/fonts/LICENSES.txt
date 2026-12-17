@@ -1,0 +1,4 @@
+Anton, Lato, EB Garamond and Noto Sans CJK JP are licensed under the SIL Open Font License 1.1.
+https://openfontlicense.org
+Subsets were made for this site; font names and licences are unchanged.
+Mumidas Signature is an original VERALABS display face for the stage name Mumidas only (Astra 6.3, 2026).

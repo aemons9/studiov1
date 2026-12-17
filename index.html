@@ -9,16 +9,20 @@
 <meta name="author" content="Mumidas and VERALABS">
 <meta name="copyright" content="© 2026 VERALABS · © 2026 Mumita Das. Co-owners of studiov.aemons.com.">
 <!-- VERIFY: ownership verification tags from Meta Business Suite, Google Search Console and others go on the lines below (see README) -->
-<meta property="og:type" content="profile">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Mumidas × VERALABS">
 <meta property="og:title" content="Mumidas × VERALABS · Vol. 01">
 <meta property="og:description" content="Artist and influencer from Bhubaneswar, Odisha. An illustrated music story: a lamp-lit room, a guitar, and the city beyond it.">
 <meta property="og:url" content="https://studiov.aemons.com/">
-<meta property="og:image" content="https://studiov.aemons.com/assets/img/og.jpg">
+<meta property="og:image" content="https://studiov.aemons.com/assets/img/share-static-bloom.jpg">
+<meta property="og:image:secure_url" content="https://studiov.aemons.com/assets/img/share-static-bloom.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VERALABS presents Mumidas, Vol. 01: an illustrated music story">
+<meta property="og:image:alt" content="The Static Bloom cover poster: VERALABS presents Static Bloom, with Mumidas">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mumidas × VERALABS · Vol. 01">
+<meta name="twitter:image" content="https://studiov.aemons.com/assets/img/share-static-bloom.jpg">
 <link rel="canonical" href="https://studiov.aemons.com/">
 <link rel="me" href="https://www.instagram.com/mumitadas_/">
 <link rel="icon" href="assets/img/dial.svg" type="image/svg+xml">
@@ -27,7 +31,7 @@
 <link rel="preload" href="assets/fonts/anton.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/fonts/lato-black.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/fonts/jp.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/plate-wood-640.webp 640w, assets/img/plate-wood.webp 1080w" imagesizes="(max-width:899px) 66vw, 440px">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="assets/img/plate-wood-640.webp 640w, assets/img/plate-wood.webp 1080w" imagesizes="(max-width:899px) 66vw, 440px">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Person","@id":"https://studiov.aemons.com/#mumita-das","name":"Mumidas","jobTitle":"Actor","url":"https://studiov.aemons.com/","sameAs":["https://www.instagram.com/mumitadas_/"],
@@ -110,6 +114,7 @@ button{font:inherit;color:inherit}
 /* ============ COVER ============ */
 .cover{position:relative;min-height:100svh;overflow:hidden;overflow:clip;display:grid;align-items:center;padding:calc(env(safe-area-inset-top) + 84px) var(--pad) 70px}
 .cover-sky{position:absolute;inset:0;margin:0}
+.cover-sky picture{display:contents}
 .cover-sky img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .cover-sky::after{content:"";position:absolute;inset:0;background:
   radial-gradient(46% 62% at 74% 54%,rgba(255,157,46,.2),rgba(255,157,46,.06) 55%,transparent 75%),
@@ -621,7 +626,7 @@ dialog.reader::backdrop{background:rgba(4,6,14,.97)}
 <main>
 <!-- ================= COVER ================= -->
 <section class="cover" id="top" data-weather="petals" data-chip="" aria-labelledby="name">
-  <figure class="cover-sky"><img src="assets/img/sky.webp" alt="" width="1672" height="941"></figure>
+  <figure class="cover-sky"><picture><source media="(max-aspect-ratio: 3/4)" srcset="assets/img/sky-tall.webp" width="720" height="941"><img src="assets/img/sky.webp" alt="" width="1672" height="941" fetchpriority="low"></picture></figure>
   <div class="speed" aria-hidden="true"></div>
   <p class="vert" lang="ja" aria-hidden="true">音楽の物語　第一巻</p>
   <div class="cover-grid">
@@ -650,7 +655,7 @@ dialog.reader::backdrop{background:rgba(4,6,14,.97)}
       </figure>
       <span class="perch cat" id="perch" aria-hidden="true"></span>
       <span class="sfx pop" style="--r:-13deg;--d:4" lang="ja" aria-hidden="true">ジャーン</span>
-      <img class="sticker pop" style="--r:-4deg;--d:6" src="assets/img/st-pose.webp" width="720" height="1278" alt="" aria-hidden="true">
+      <img class="sticker pop" style="--r:-4deg;--d:6" src="assets/img/st-pose.webp" srcset="assets/img/st-pose-400.webp 400w, assets/img/st-pose.webp 720w" sizes="(max-width:899px) 31vw, 230px" width="720" height="1278" fetchpriority="low" alt="" aria-hidden="true">
     </div>
   </div>
   <p class="k issue" aria-hidden="true">No. 01<i>/</i>Dec 2026<i>/</i>@veracrvs</p>
@@ -1003,7 +1008,7 @@ dialog.reader::backdrop{background:rgba(4,6,14,.97)}
   <div class="paper" data-in>
     <p class="k"><span lang="ja" aria-hidden="true">あとがき　</span>Afterword<i>/</i>Credits</p>
     <h2 id="credits-h">Vol. 01</h2>
-    <p class="with-ink"><span>With</span><img src="assets/img/mumidas-ink.svg" width="4420" height="1390" alt="Mumidas"></p>
+    <p class="with-ink"><span>With</span><img src="assets/img/mumidas-ink.svg" width="4420" height="1390" loading="lazy" decoding="async" alt="Mumidas"></p>
     <dl class="cred">
       <div><dt>On screen</dt><dd>An actor in the films, an illustrated character in Sonic Train</dd></div>
       <div><dt>Films, animation and guitar studies</dt><dd>VERALABS × Astra 6.3</dd></div>
